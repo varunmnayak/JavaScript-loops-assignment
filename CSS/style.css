@@ -1,0 +1,38 @@
+body {
+    background: #e5e5e5;
+}
+
+.main-card {
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+.output-box {
+    background: #f8f8f8;
+    border-radius: 6px;
+    min-height: 80px;
+    font-size: 14px;
+    overflow-x: auto;
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 18px;
+    }
+    .main-card {
+        padding: 15px;
+    }
+    .output-box {
+        font-size: 13px;
+    }
+}
+@media (min-width: 577px) and (max-width: 992px) {
+    h1 {
+        font-size: 22px;
+    }
+}
+@media (min-width: 993px) {
+    h1 {
+        font-size: 26px;
+    }
+}
